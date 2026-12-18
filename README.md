@@ -1,16 +1,25 @@
-# React + Vite
+# Blue Ocean
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive company website built with React, with animated sections and a light and dark theme.
 
-Currently, two official plugins are available:
+**Live site:** https://blue-ocean-gray.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Pages for home, about, brands and contact, with React Router
+- Light and dark theme switch
+- Animated backgrounds with Three.js and Vanta, and particles with tsParticles
+- Scroll animations with Framer Motion and React Intersection Observer
+- Carousels with React Slick
+- Scroll to top on every page change
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+React, Vite, Tailwind CSS, React Router, Framer Motion, Three.js, Vanta, React Slick, Lucide icons. Deployed on Vercel.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Running it locally
+
+```bash
+npm install
+npm run dev
+```
